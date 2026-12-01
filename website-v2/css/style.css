@@ -145,3 +145,9 @@ h4 { font-size: 18px; margin: 0 0 6px; }
   .hero { min-height: 60vh; }
   .tile { min-height: 140px; font-size: 26px; }
 }
+
+/* Price lists (ESL and Tutoring pages): centred, like the original site */
+.pricing { text-align: center; }
+.pricing p { margin: 0 0 8px; }
+.pricing ul { list-style-position: inside; padding-left: 0; }
+.pricing .note { font-size: 15px; color: var(--muted); margin-top: 16px; }
