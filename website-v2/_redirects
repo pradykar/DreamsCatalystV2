@@ -1,0 +1,12 @@
+# Old page addresses -> new page addresses (used by Cloudflare Pages)
+/esl-tours-%26-field-trips  /esl-tours-and-field-trips/  301
+/esl-tours-%26-field-trips/  /esl-tours-and-field-trips/  301
+/esl-tours-&-field-trips  /esl-tours-and-field-trips/  301
+/esl-tours-&-field-trips/  /esl-tours-and-field-trips/  301
+/esl-immigration-partners-1  /esl-immigration-partners/  301
+/esl-immigration-partners-1/  /esl-immigration-partners/  301
+/custom-tutoring%2Fcoaching  /custom-tutoring-coaching/  301
+/custom-tutoring%2Fcoaching/  /custom-tutoring-coaching/  301
+/custom-tutoring/coaching  /custom-tutoring-coaching/  301
+/custom-tutoring/coaching/  /custom-tutoring-coaching/  301
+/m/*  /  302

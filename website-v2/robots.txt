@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.dreamscatalyst.com/sitemap.xml
